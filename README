@@ -1,0 +1,57 @@
+# URL Shortener
+
+A simple URL Shortener built with Node.js, Express.js, MongoDB and NanoID.
+
+## Features
+- Generate short URLs
+- Store URLs in MongoDB
+- Redirect to original URLs
+
+## Tech Stack
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- NanoID
+
+## Installation
+
+```bash
+npm install
+node server.js
+```
+
+## Environment Variables
+
+Create a `.env` file:
+
+```env
+MONGO_URI=mongodb://localhost:27017/urlshortener
+PORT=5000
+```
+
+## API Endpoints
+
+### Create Short URL
+
+POST `/shorten`
+
+```json
+{
+  "originalUrl": "https://www.google.com"
+}
+```
+
+### Redirect
+
+GET `/:code`
+
+Example:
+
+```
+http://localhost:5000/gsQp4c
+```
+
+## Author
+
+Kshitiz Kumar Chandel
